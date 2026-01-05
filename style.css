@@ -1,0 +1,233 @@
+/****** reset *******/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Questrial", sans-serif;
+}
+
+main {
+  max-width: 1200px;
+  margin-inline: auto;
+  padding: 10px;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 0%;
+}
+
+/***** menu ******/
+
+.logo img {
+  width: 100px;
+  height: 100px;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background-color: #ffffff;
+
+  box-shadow: 0px 20px 30px rgba(0, 0, 0, 0.1);
+
+  background-size: 100%;
+}
+
+a {
+  color: rgb(0, 0, 0);
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.burgermenu :hover {
+  color: rgb(225, 193, 117);
+}
+
+/**** forside knapper ****/
+.forside {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.forside a {
+  color: white;
+  font-size: 25px;
+  background-color: rgb(225, 193, 117);
+  border-radius: 5%;
+  padding: 10px;
+}
+
+.forside li :hover {
+  color: rgb(225, 193, 117);
+  background-color: black;
+}
+
+.her li {
+  padding: 0%;
+}
+
+/***** projekter site *****/
+.projekter img {
+  margin-top: 50px;
+  margin-bottom: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.projekter :hover {
+  color: rgb(225, 193, 117);
+}
+
+.projekter {
+  display: grid;
+  grid-template-columns: 1fr;
+  background-color: rgb(255, 255, 255);
+  width: auto;
+  height: auto;
+  align-items: center;
+  row-gap: 20px;
+}
+
+.tema {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.tema a {
+  color: white;
+  font-size: 24px;
+  background-color: rgb(225, 193, 117);
+  border-radius: 5%;
+  padding: 10px;
+}
+
+.tema li :hover {
+  color: rgb(225, 193, 117);
+  background-color: black;
+}
+
+/*** om mig ***/
+.mig {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+}
+
+.mig p {
+  padding: 20px;
+  padding-top: 10px;
+}
+
+.mig img {
+  padding: 20px;
+}
+
+.mig dl {
+  padding-left: 20px;
+  font-size: 20px;
+  padding-top: 10px;
+  padding-right: 20px;
+  padding-bottom: 20px;
+}
+
+.mig dd {
+  padding-bottom: 20px;
+}
+
+.mig ul {
+  padding-top: 210px;
+}
+
+/*** tema sites ***/
+.grid_1 {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.grid_1 img {
+  padding: 20px;
+  padding-top: 0%;
+  padding-bottom: 35px;
+}
+
+.grid_2 h2 {
+  padding-top: 35px;
+}
+
+.grid_2 a {
+  color: white;
+  font-size: 25px;
+  background-color: rgb(225, 193, 117);
+  border-radius: 5%;
+  padding: 10px;
+}
+
+.grid_2 li :hover {
+  color: rgb(225, 193, 117);
+  background-color: black;
+}
+
+.grid_2 li {
+  padding: 0%;
+}
+
+.grid_2 img {
+  padding: 20px;
+  padding-top: 0%;
+}
+
+@media screen and (min-width: 800px) {
+}
+
+/**** footer ****/
+footer {
+  color: rgb(255, 255, 255);
+
+  font-weight: 900;
+  background-color: black;
+  height: 300px;
+  margin-top: 50px;
+  font-size: 25px;
+  background-size: 100%;
+}
+
+footer h1 {
+  padding-left: 30px;
+  color: #ffffff;
+  font-size: 40px;
+  text-align: left;
+  padding-bottom: 0px;
+}
+
+footer p {
+  padding-left: 30px;
+  padding-top: 10px;
+}
+
+footer a {
+  color: rgb(225, 193, 117);
+  font-size: 15px;
+  background-color: rgb(0, 0, 0);
+  border-radius: 5%;
+  padding: 0px;
+  margin-left: 20px;
+  display: flex;
+}
+
+footer li :hover {
+  color: rgb(255, 255, 255);
+  background-color: rgb(0, 0, 0);
+}
+
+.footerdiv {
+  max-width: 1200px;
+  background-color: rgb(0, 0, 0);
+  align-items: center;
+  margin-inline: auto;
+}

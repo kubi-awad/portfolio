@@ -1,0 +1,94 @@
+@media screen and (max-width: 800px) {
+  ul li {
+    display: flex;
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 33px;
+  }
+
+  h2 {
+    font-size: 25px;
+  }
+
+  .her ul li {
+    padding: 0%;
+  }
+
+  .grid_2 li {
+    padding: 0%;
+  }
+
+  .grid_2 a {
+    margin-left: 20px;
+    margin-bottom: 20px;
+  }
+
+  .forside a {
+    margin-left: 20px;
+    margin-bottom: 20px;
+    margin-top: 10px;
+  }
+
+  .tema a {
+    margin-left: 20px;
+    margin-bottom: 20px;
+    margin-top: 10px;
+    font-size: 20px;
+  }
+
+  .mig {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (min-width: 800px) {
+  ul li {
+    display: inline;
+    padding: 10px;
+  }
+
+  ul {
+    padding: 20px;
+  }
+
+  ul li {
+    padding: 10px;
+  }
+
+  footer ul li {
+    display: flex;
+    padding-left: 0%;
+    margin-left: -10px;
+  }
+
+  .mig p {
+    padding-right: 20px;
+  }
+
+  .projekter {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .grid_2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+  }
+
+  .grid_2 img {
+    padding: 20px;
+    padding-top: 0%;
+    height: 300px;
+  }
+
+  .flex {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .flex :last-child {
+    margin-top: auto;
+  }
+}
